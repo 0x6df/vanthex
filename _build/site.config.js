@@ -1,7 +1,7 @@
 /* Public address and search-engine texts.
    When the site moves to its own domain, change `base` (keep the trailing slash) and run:  node _build/build.js */
 module.exports = {
-  base: "https://hacky-sec.github.io/vanthex/",
+  base: "https://0x6df.github.io/vanthex/",
   name: "Vanthex Security",
 
   // Home page <title> / meta description

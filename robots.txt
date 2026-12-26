@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hacky-sec.github.io/vanthex/sitemap.xml
+Sitemap: https://0x6df.github.io/vanthex/sitemap.xml
