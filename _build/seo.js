@@ -97,7 +97,7 @@ function toTurkish(html, slug, T, service) {
       .replace(/ href="(services\/)?([a-z-]+)\.html"/, (m, dir, s) => cfg.services[s] ? ` href="${dir ? "hizmetler/" : ""}${cfg.services[s].slug}.html"` : m);
   });
   html = html.replace('<html lang="en">', '<html lang="tr">');
-  const msg = JSON.stringify(Object.fromEntries(["f.ok", "f.err", "nl.ok", "nl.err"].map(k => [k, T[k]])));
+  const msg = JSON.stringify(Object.fromEntries(["f.ok", "f.err", "f.fail"].map(k => [k, T[k]])));
   html = html.replace(/<script src="([^"]*assets\/app\.js)">/, (m, src) => `<script>var MSG=${msg};</script>\n<script src="${src}">`);
   return finish(html, slug, "tr", service);
 }

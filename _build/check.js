@@ -30,7 +30,8 @@ for (const slug of slugs) for (const lang of ["en", "tr"]) {
   const tags = [...h.matchAll(/<(?:a|link|script|img)\b[^>]*>/g)].map(m => m[0]);
   for (const tag of tags) for (const u of one(tag, / (?:href|src)="([^"]*)"/g)) {
     if (/^https?:/.test(u)) { if (u.startsWith(cfg.base) && !fs.existsSync(file(u.slice(cfg.base.length)))) bad("eksik dosya " + u); continue; }
-    if (u === "#") continue;                                   // placeholder links (social accounts, privacy texts)
+    if (u === "#" || u === "") { bad("boş bağlantı: " + tag.slice(0, 80)); continue; }
+    if (/^(mailto|tel):/.test(u)) continue;
     const [p, hash] = u.split("#");
     const target = p === "" ? file(rel) : path.resolve(path.dirname(file(rel)), p);
     const f = p.endsWith("/") ? path.join(target, "index.html") : target;
@@ -40,6 +41,10 @@ for (const slug of slugs) for (const lang of ["en", "tr"]) {
     if (tag.startsWith("<a") && !/data-lang=/.test(tag) && f.endsWith(".html") && !fs.readFileSync(f, "utf8").includes(`<html lang="${lang}"`)) bad("dil değiştiren bağlantı " + u);
   }
   for (const id of new Set(one(h, /<use href="#([^"]+)"/g))) if (!h.includes(`id="${id}"`)) bad("tanımsız ikon " + id);
+  if (/000 00 00|example\.com/.test(h)) bad("örnek iletişim bilgisi");
+  if (/fonts\.(googleapis|gstatic)\.com/.test(h)) bad("dış yazı tipi bağlantısı");
+  const heads = one(h.slice(h.indexOf("<main")), /<h([1-6])\b/g).map(Number);
+  heads.forEach((n, i) => { if (i && n > heads[i - 1] + 1) bad(`başlık sırası h${heads[i - 1]} → h${n}`); });
   const pdf = one(h, / href="([^"]*\.pdf)"/g);
   if (!pdf.length || pdf.some(u => !u.endsWith(lang === "tr" ? "_TR.pdf" : "_EN.pdf"))) bad("katalog dili " + pdf.join(", "));
 

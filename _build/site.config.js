@@ -4,6 +4,16 @@ module.exports = {
   base: "https://0x6df.github.io/vanthex/",
   name: "Vanthex Security",
 
+  // Contact details. Leave a value empty ("") until it is real: empty items are not shown on the site.
+  // formEndpoint: address of a form service that accepts a POST; it also needs both privacyUrl values (KVKK notice).
+  contact: {
+    email: "",
+    phone: "",
+    formEndpoint: "",
+    privacyUrl: { en: "", tr: "" },
+    social: { linkedin: "", x: "", youtube: "" },
+  },
+
   // Home page <title> / meta description
   home: {
     en: { title: "Penetration Testing & Social Engineering Services | Vanthex Security",

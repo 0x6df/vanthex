@@ -5,8 +5,7 @@
   const MSG = Object.assign({
     "f.ok": "Thank you! Your request has been received and we'll be in touch shortly.",
     "f.err": "Please enter your name, a valid email and tick the consent box.",
-    "nl.ok": "Thanks, you're subscribed.",
-    "nl.err": "Please enter a valid email address."
+    "f.fail": "Your request could not be sent. Please try again shortly."
   }, window.MSG);
 
   /* Language links: remember the choice (English pages send a returning Turkish visitor on) and keep the section */
@@ -24,25 +23,22 @@
   /* Close the mega menu after picking a link */
   document.querySelectorAll(".mega a").forEach(a => a.addEventListener("click", () => document.activeElement && document.activeElement.blur()));
 
-  /* Forms: no backend yet; connect to your form endpoint (e.g. Formspree) before going live */
+  /* Contact form (only on the page when site.config.js has a formEndpoint).
+     "Received" is shown only after the form service has confirmed it. */
   const isEmail = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
-  function say(id, ok, okKey, errKey) {
-    const n = document.getElementById(id);
-    n.style.color = ok ? "var(--accent)" : "var(--danger)";
-    n.textContent = MSG[ok ? okKey : errKey];
-  }
   const cf = document.getElementById("contactForm");
-  if (cf) cf.addEventListener("submit", e => {
+  if (cf) cf.addEventListener("submit", async e => {
     e.preventDefault();
-    const el = cf.elements;
-    const ok = el.namedItem("name").value.trim() && isEmail(el.namedItem("email").value) && cf.querySelector(".consent input").checked;
-    say("formNote", ok, "f.ok", "f.err"); if (ok) cf.reset();
-  });
-  const nf = document.getElementById("newsForm");
-  if (nf) nf.addEventListener("submit", e => {
-    e.preventDefault();
-    const ok = isEmail(nf.elements.namedItem("email").value);
-    say("newsNote", ok, "nl.ok", "nl.err"); if (ok) nf.reset();
+    const el = cf.elements, btn = cf.querySelector("[type=submit]"), note = document.getElementById("formNote");
+    const say = (key, ok) => { note.style.color = ok ? "var(--accent)" : "var(--danger)"; note.textContent = MSG[key]; };
+    if (!(el.namedItem("name").value.trim() && isEmail(el.namedItem("email").value) && cf.querySelector(".consent input").checked)) return say("f.err", false);
+    btn.disabled = true; note.textContent = "";
+    try {
+      const res = await fetch(cf.action, { method: "POST", body: new FormData(cf), headers: { Accept: "application/json" } });
+      if (!res.ok) throw new Error(res.status);
+      say("f.ok", true); cf.reset();
+    } catch (err) { say("f.fail", false); }
+    btn.disabled = false;
   });
   const y = document.getElementById("year"); if (y) y.textContent = new Date().getFullYear();
 

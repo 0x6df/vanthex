@@ -23,9 +23,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://0x6df.github.io/vanthex/#organization","name":"Vanthex Security","url":"https://0x6df.github.io/vanthex/","logo":"https://0x6df.github.io/vanthex/logo/vanthex-icon.svg"},{"@type":"Service","@id":"https://0x6df.github.io/vanthex/tr/hizmetler/kablosuz-ag-sizma-testi.html#service","url":"https://0x6df.github.io/vanthex/tr/hizmetler/kablosuz-ag-sizma-testi.html","name":"Kablosuz Ağ Sızma Testi","description":"Kablosuz ağ sızma testi: WPA2/WPA3, 802.1X, sahte erişim noktası ve misafir ağı izolasyonu. Ofis, şube ve mağazalarınızda yerinde test.","serviceType":"Kablosuz Ağ Sızma Testi","provider":{"@id":"https://0x6df.github.io/vanthex/#organization"},"areaServed":{"@type":"Country","name":"Türkiye"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://0x6df.github.io/vanthex/tr/"},{"@type":"ListItem","position":2,"name":"Kablosuz Ağ Sızma Testi","item":"https://0x6df.github.io/vanthex/tr/hizmetler/kablosuz-ag-sizma-testi.html"}]}]}</script>
 <!--SEO-END-->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" href="../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
 <link rel="stylesheet" href="../../assets/site.css">
 </head>
@@ -74,15 +72,10 @@
 <div class="util">
   <div class="wrap">
     <div class="util-l">
-      <span><svg width="14" height="14"><use href="#i-mail"/></svg>info@vanthex.com.tr</span>
-      <span><svg width="14" height="14"><use href="#i-phone"/></svg>+90 (212) 000 00 00</span>
+      <!--UTIL-START--><span><svg width="14" height="14"><use href="#i-pin"/></svg><span data-i18n="ct.addr">İstanbul, Türkiye</span></span><!--UTIL-END-->
     </div>
     <div class="util-r">
-      <div class="social">
-        <a href="#" aria-label="LinkedIn"><svg width="15" height="15"><use href="#i-in"/></svg></a>
-        <a href="#" aria-label="X"><svg width="14" height="14"><use href="#i-x"/></svg></a>
-        <a href="#" aria-label="YouTube"><svg width="16" height="16"><use href="#i-yt"/></svg></a>
-      </div>
+      <!--SOCIAL-TOP-START--><!--SOCIAL-TOP-END-->
       <div class="lang" role="group" aria-label="Dil">
         <a href="../../services/wireless-network.html" hreflang="en" lang="en" data-lang="en">EN</a>
         <a href="../../tr/hizmetler/kablosuz-ag-sizma-testi.html" hreflang="tr" lang="tr" data-lang="tr" aria-current="true">TR</a>
@@ -108,7 +101,7 @@
               <a href="../index.html#contact" class="more"><span data-i18n="band.cta">Görüşme planlayın</span><svg width="14" height="14"><use href="#i-arrow"/></svg></a>
             </div>
             <div>
-              <h6 data-i18n="pt.title">Sızma Testi</h6>
+              <p class="mega-h" data-i18n="pt.title">Sızma Testi</p>
               <ul>
                 <li><a href="ic-ag-sizma-testi.html"><svg width="16" height="16"><use href="#i-network"/></svg><span data-i18n="pt.int.t">İç Ağ (Internal)</span></a></li>
                 <li><a href="dis-ag-sizma-testi.html"><svg width="16" height="16"><use href="#i-globe"/></svg><span data-i18n="pt.ext.t">Dış Ağ (External)</span></a></li>
@@ -121,7 +114,7 @@
               </ul>
             </div>
             <div>
-              <h6 data-i18n="se.title">Sosyal Mühendislik ve Farkındalık</h6>
+              <p class="mega-h" data-i18n="se.title">Sosyal Mühendislik ve Farkındalık</p>
               <ul>
                 <li><a href="oltalama-simulasyonu.html"><svg width="16" height="16"><use href="#i-mail"/></svg><span data-i18n="se.ph.t">Oltalama (Phishing) Simülasyonu</span></a></li>
                 <li><a href="hedefli-oltalama-testi.html"><svg width="16" height="16"><use href="#i-hook"/></svg><span data-i18n="se.sp.t">Hedefli Oltalama (Spear Phishing)</span></a></li>
@@ -130,12 +123,12 @@
               </ul>
             </div>
             <div>
-              <h6 data-i18n="mega.reg">Mevzuata Göre</h6>
+              <p class="mega-h" data-i18n="mega.reg">Mevzuata Göre</p>
               <ul>
                 <li><a href="../index.html#compliance">PCI DSS</a></li>
                 <li><a href="../index.html#compliance">ISO/IEC 27001</a></li>
                 <li><a href="../index.html#compliance" data-i18n="reg.bddk.s">BDDK (Bankacılık)</a></li>
-                <li><a href="../index.html#compliance" data-i18n="reg.cb.s">CBDDO Bilgi Güvenliği Rehberi</a></li>
+                <li><a href="../index.html#compliance" data-i18n="reg.cb.s">7545 sayılı Kanun ve BİG Rehberi</a></li>
                 <li><a href="../index.html#compliance" data-i18n="reg.kvkk.s">KVKK / GDPR</a></li>
                 <li><a href="../index.html#compliance">DORA</a></li>
               </ul>
@@ -145,7 +138,6 @@
       </div>
       <a href="../index.html#compliance" data-i18n="nav.comp">Uyumluluk</a>
       <a href="../index.html#industries" data-i18n="nav.ind">Sektörler</a>
-      <a href="../index.html#resources" data-i18n="nav.res">Kaynaklar</a>
       <a href="../index.html#contact" data-i18n="nav.contact">İletişim</a>
     </nav>
     <div class="nav-right">
@@ -174,7 +166,6 @@
     <div class="grp" data-i18n="nav.more">Diğer</div>
     <a href="../index.html#compliance" data-i18n="nav.comp">Uyumluluk</a>
     <a href="../index.html#industries" data-i18n="nav.ind">Sektörler</a>
-    <a href="../index.html#resources" data-i18n="nav.res">Kaynaklar</a>
     <a href="../index.html#contact" data-i18n="nav.cta">Teklif Alın</a>
   </div>
 </header>
@@ -206,23 +197,23 @@
       <div class="blk" id="scope">
         <h2><span data-i18n="l.scope">Neleri test ediyoruz</span></h2>
         <div class="scope-grid">
-            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h4 data-i18n="s.sc.0.t">Kablosuz keşif</h4><p data-i18n="s.sc.0.d">Tüm SSID'ler, erişim noktaları, şifreleme türleri ve bina dışına taşan sinyal.</p></div></div>
-            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h4 data-i18n="s.sc.1.t">WPA2/WPA3-Personal</h4><p data-i18n="s.sc.1.d">El sıkışma ve PMKID yakalama, ön paylaşımlı anahtarların çevrimdışı kırılması.</p></div></div>
-            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h4 data-i18n="s.sc.2.t">WPA2/WPA3-Enterprise</h4><p data-i18n="s.sc.2.d">Etki alanı kimlik bilgilerini yakalamak için 802.1X/EAP'ye karşı sahte erişim noktası (evil twin) saldırıları.</p></div></div>
-            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h4 data-i18n="s.sc.3.t">Misafir ağı izolasyonu</h4><p data-i18n="s.sc.3.d">Misafir ve IoT ağlarının kurumsal sistemlere erişip erişemediği.</p></div></div>
-            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h4 data-i18n="s.sc.4.t">İzinsiz erişim noktaları</h4><p data-i18n="s.sc.4.d">Ağınıza bağlanmış, gizli giriş noktası oluşturan yetkisiz cihazlar.</p></div></div>
-            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h4 data-i18n="s.sc.5.t">İstemci saldırıları</h4><p data-i18n="s.sc.5.d">Dizüstü bilgisayar ve telefonların sahte ağlara otomatik bağlanıp kimlik bilgisi sızdırıp sızdırmadığı.</p></div></div>
+            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h3 data-i18n="s.sc.0.t">Kablosuz keşif</h3><p data-i18n="s.sc.0.d">Tüm SSID'ler, erişim noktaları, şifreleme türleri ve bina dışına taşan sinyal.</p></div></div>
+            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h3 data-i18n="s.sc.1.t">WPA2/WPA3-Personal</h3><p data-i18n="s.sc.1.d">El sıkışma ve PMKID yakalama, ön paylaşımlı anahtarların çevrimdışı kırılması.</p></div></div>
+            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h3 data-i18n="s.sc.2.t">WPA2/WPA3-Enterprise</h3><p data-i18n="s.sc.2.d">Etki alanı kimlik bilgilerini yakalamak için 802.1X/EAP'ye karşı sahte erişim noktası (evil twin) saldırıları.</p></div></div>
+            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h3 data-i18n="s.sc.3.t">Misafir ağı izolasyonu</h3><p data-i18n="s.sc.3.d">Misafir ve IoT ağlarının kurumsal sistemlere erişip erişemediği.</p></div></div>
+            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h3 data-i18n="s.sc.4.t">İzinsiz erişim noktaları</h3><p data-i18n="s.sc.4.d">Ağınıza bağlanmış, gizli giriş noktası oluşturan yetkisiz cihazlar.</p></div></div>
+            <div class="scope-item"><span class="ic"><svg width="18" height="18"><use href="#i-check"/></svg></span><div><h3 data-i18n="s.sc.5.t">İstemci saldırıları</h3><p data-i18n="s.sc.5.d">Dizüstü bilgisayar ve telefonların sahte ağlara otomatik bağlanıp kimlik bilgisi sızdırıp sızdırmadığı.</p></div></div>
         </div>
       </div>
       <div class="blk" id="method">
         <h2><span data-i18n="l.method">Nasıl test ediyoruz</span></h2>
         <p class="ptes-note"><span data-i18n="l.ptes">Her adım PTES standardının bir aşamasına karşılık gelir.</span> <a href="../index.html#process"><span data-i18n="l.ptesl">Metodolojimizin tamamı →</span></a></p>
         <ol class="timeline">
-            <li><div class="tl-head"><h4 data-i18n="s.m.0.t">Keşif</h4><span class="ptes-tag" lang="en">PTES · Intelligence Gathering</span></div><p data-i18n="s.m.0.d">Binanızda ve çevresinde görülen tüm kablosuz ağları, erişim noktalarını ve istemcileri çıkarırız.</p></li>
-            <li><div class="tl-head"><h4 data-i18n="s.m.1.t">Analiz</h4><span class="ptes-tag" lang="en">PTES · Vulnerability Analysis</span></div><p data-i18n="s.m.1.d">Kapsamdaki her ağ için zayıf şifreleme, kimlik doğrulama ve yapılandırmaları belirleriz.</p></li>
-            <li><div class="tl-head"><h4 data-i18n="s.m.2.t">Saldırı</h4><span class="ptes-tag" lang="en">PTES · Exploitation</span></div><p data-i18n="s.m.2.d">Anahtarları yakalar ve kırar, evil twin saldırıları yapar, istemci davranışını test ederiz.</p></li>
-            <li><div class="tl-head"><h4 data-i18n="s.m.3.t">Ağa sıçrama</h4><span class="ptes-tag" lang="en">PTES · Post-Exploitation</span></div><p data-i18n="s.m.3.d">Bağlandığımız her ağdan hangi kurumsal sistem ve verilere ulaşılabildiğini kontrol ederiz.</p></li>
-            <li><div class="tl-head"><h4 data-i18n="s.m.4.t">Raporlama</h4><span class="ptes-tag" lang="en">PTES · Reporting</span></div><p data-i18n="s.m.4.d">Her yolu kanıtlarıyla, kapsama haritasıyla ve önceliklendirilmiş çözümlerle belgeleriz.</p></li>
+            <li><div class="tl-head"><h3 data-i18n="s.m.0.t">Keşif</h3><span class="ptes-tag" lang="en">PTES · Intelligence Gathering</span></div><p data-i18n="s.m.0.d">Binanızda ve çevresinde görülen tüm kablosuz ağları, erişim noktalarını ve istemcileri çıkarırız.</p></li>
+            <li><div class="tl-head"><h3 data-i18n="s.m.1.t">Analiz</h3><span class="ptes-tag" lang="en">PTES · Vulnerability Analysis</span></div><p data-i18n="s.m.1.d">Kapsamdaki her ağ için zayıf şifreleme, kimlik doğrulama ve yapılandırmaları belirleriz.</p></li>
+            <li><div class="tl-head"><h3 data-i18n="s.m.2.t">Saldırı</h3><span class="ptes-tag" lang="en">PTES · Exploitation</span></div><p data-i18n="s.m.2.d">Anahtarları yakalar ve kırar, evil twin saldırıları yapar, istemci davranışını test ederiz.</p></li>
+            <li><div class="tl-head"><h3 data-i18n="s.m.3.t">Ağa sıçrama</h3><span class="ptes-tag" lang="en">PTES · Post-Exploitation</span></div><p data-i18n="s.m.3.d">Bağlandığımız her ağdan hangi kurumsal sistem ve verilere ulaşılabildiğini kontrol ederiz.</p></li>
+            <li><div class="tl-head"><h3 data-i18n="s.m.4.t">Raporlama</h3><span class="ptes-tag" lang="en">PTES · Reporting</span></div><p data-i18n="s.m.4.d">Her yolu kanıtlarıyla, kapsama haritasıyla ve önceliklendirilmiş çözümlerle belgeleriz.</p></li>
         </ol>
       </div>
       <div class="blk" id="findings">
@@ -292,19 +283,19 @@
     <div class="cards">
           <a class="card" href="ddos-testi.html">
             <span class="ic blue"><svg width="20" height="20"><use href="#i-bolt"/></svg></span>
-            <h4 data-i18n="r.0.t">DoS / DDoS Dayanıklılık Testi</h4>
+            <h3 data-i18n="r.0.t">DoS / DDoS Dayanıklılık Testi</h3>
             <p data-i18n="r.0.d">Servislerinizin saldırı altında ne kadar ayakta kaldığını gösteren kontrollü yük ve saldırı simülasyonları.</p>
             <span class="more"><span data-i18n="more">Detaylı bilgi</span><svg width="14" height="14"><use href="#i-arrow"/></svg></span>
           </a>
           <a class="card" href="ic-ag-sizma-testi.html">
             <span class="ic blue"><svg width="20" height="20"><use href="#i-network"/></svg></span>
-            <h4 data-i18n="r.1.t">İç Ağ Sızma Testi</h4>
+            <h3 data-i18n="r.1.t">İç Ağ Sızma Testi</h3>
             <p data-i18n="r.1.d">Ağınıza erişim sağlamış bir saldırganı veya kötü niyetli bir çalışanı simüle eder.</p>
             <span class="more"><span data-i18n="more">Detaylı bilgi</span><svg width="14" height="14"><use href="#i-arrow"/></svg></span>
           </a>
           <a class="card" href="dis-ag-sizma-testi.html">
             <span class="ic blue"><svg width="20" height="20"><use href="#i-globe"/></svg></span>
-            <h4 data-i18n="r.2.t">Dış Ağ Sızma Testi</h4>
+            <h3 data-i18n="r.2.t">Dış Ağ Sızma Testi</h3>
             <p data-i18n="r.2.d">İnternete açık tüm varlıklarınızı, dışarıdaki bir saldırganın gözünden test eder.</p>
             <span class="more"><span data-i18n="more">Detaylı bilgi</span><svg width="14" height="14"><use href="#i-arrow"/></svg></span>
           </a>
@@ -324,26 +315,14 @@
 
 <footer>
   <div class="wrap">
-    <div class="news">
-      <div><h4 data-i18n="nl.t">Güvenlik bültenimize abone olun</h4><p data-i18n="nl.d">Ayda bir kısa e-posta: yeni zafiyetler, saldırı trendleri ve pratik öneriler.</p></div>
-      <form id="newsForm" novalidate>
-        <input type="email" name="email" data-i18n-ph="nl.ph" placeholder="Kurumsal e-posta adresiniz" aria-label="E-posta">
-        <button class="btn btn-primary" type="submit" data-i18n="nl.btn">Abone ol</button>
-        <p class="form-note" id="newsNote" role="status"></p>
-      </form>
-    </div>
     <div class="foot">
       <div class="foot-brand">
         <a href="../index.html" class="brand"><svg><use href="#logo-rev"/></svg><span>VANTHEX<small lang="en">Security</small></span></a>
         <p data-i18n="ft.about">Kurumların zafiyetlerini istismar edilmeden önce bulup gidermesine yardımcı olan ofansif güvenlik hizmetleri.</p>
-        <div class="social">
-          <a href="#" aria-label="LinkedIn"><svg width="15" height="15"><use href="#i-in"/></svg></a>
-          <a href="#" aria-label="X"><svg width="14" height="14"><use href="#i-x"/></svg></a>
-          <a href="#" aria-label="YouTube"><svg width="16" height="16"><use href="#i-yt"/></svg></a>
-        </div>
+        <!--SOCIAL-FOOT-START--><!--SOCIAL-FOOT-END-->
       </div>
       <div>
-        <h5 data-i18n="pt.title">Sızma Testi</h5>
+        <p class="foot-h" data-i18n="pt.title">Sızma Testi</p>
         <ul>
           <li><a href="ic-ag-sizma-testi.html" data-i18n="pt.int.t">İç Ağ (Internal)</a></li>
           <li><a href="dis-ag-sizma-testi.html" data-i18n="pt.ext.t">Dış Ağ (External)</a></li>
@@ -356,7 +335,7 @@
         </ul>
       </div>
       <div>
-        <h5 data-i18n="se.title">Sosyal Mühendislik ve Farkındalık</h5>
+        <p class="foot-h" data-i18n="se.title">Sosyal Mühendislik ve Farkındalık</p>
         <ul>
           <li><a href="oltalama-simulasyonu.html" data-i18n="se.ph.t">Oltalama (Phishing) Simülasyonu</a></li>
           <li><a href="hedefli-oltalama-testi.html" data-i18n="se.sp.t">Hedefli Oltalama (Spear Phishing)</a></li>
@@ -365,15 +344,13 @@
         </ul>
       </div>
       <div>
-        <h5 data-i18n="ft.co">Kurumsal</h5>
+        <p class="foot-h" data-i18n="ft.co">Kurumsal</p>
         <ul>
           <li><a href="../index.html#compliance" data-i18n="nav.comp">Uyumluluk</a></li>
           <li><a href="../index.html#industries" data-i18n="nav.ind">Sektörler</a></li>
-          <li><a href="../index.html#resources" data-i18n="nav.res">Kaynaklar</a></li>
           <li><a href="../index.html#contact" data-i18n="nav.contact">İletişim</a></li>
           <li><a href="../../downloads/Vanthex_Hizmet-Katalogu_TR.pdf" data-href-en="../../downloads/Vanthex_Service-Catalogue_EN.pdf" data-href-tr="../../downloads/Vanthex_Hizmet-Katalogu_TR.pdf" download data-i18n="dl.short">Hizmet kataloğu (PDF)</a></li>
-          <li><a href="#" data-i18n="ft.privacy">KVKK Aydınlatma Metni</a></li>
-          <li><a href="#" data-i18n="ft.cookie">Çerez Politikası</a></li>
+          <!--PRIVACY-START--><!--PRIVACY-END-->
         </ul>
       </div>
     </div>
@@ -384,7 +361,7 @@
   </div>
 </footer>
 
-<script>var MSG={"f.ok":"Teşekkürler! Talebiniz alındı, en kısa sürede dönüş yapacağız.","f.err":"Lütfen ad, geçerli bir e-posta girin ve onay kutusunu işaretleyin.","nl.ok":"Teşekkürler, aboneliğiniz alındı.","nl.err":"Lütfen geçerli bir e-posta adresi girin."};</script>
+<script>var MSG={"f.ok":"Teşekkürler! Talebiniz alındı, en kısa sürede dönüş yapacağız.","f.err":"Lütfen ad, geçerli bir e-posta girin ve onay kutusunu işaretleyin.","f.fail":"Talebiniz gönderilemedi. Lütfen biraz sonra yeniden deneyin."};</script>
 <script src="../../assets/app.js"></script>
 </body>
 </html>
